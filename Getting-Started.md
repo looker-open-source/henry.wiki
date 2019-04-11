@@ -88,7 +88,7 @@ then Henry will look for default alias in the config file called `looker`, as if
 
     $ henry analyze models --host=looker
 
-The API3 credentials can also be passed through the command line with `--client-id` and `--client-secret`. The supplied API3 credentials can also be stored in the `config.yml` file using the `--store` flag.
+The API3 credentials can also be passed through the command line with `--client_id` and `--client_secret`. The supplied API3 credentials can also be stored in the `config.yml` file using the `--store` flag.
 
 ## Global Config File
 A global settings file called `settings.json` can be defined in `~/.henry`. The file can be used to define a number of parameters to be used at runtime. Currently available settings are listed below:
