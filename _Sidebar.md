@@ -1,5 +1,4 @@
 * [Home](https://github.com/looker-open-source/henry/wiki)
-* [Getting Started](https://github.com/looker-open-source/henry/wiki/Getting-Started)
 * [Command Reference](https://github.com/looker-open-source/henry/wiki/Command-Reference)
     * [Pulse Command](https://github.com/looker-open-source/henry/wiki/Pulse-Command)
     * [Analyze Command](https://github.com/looker-open-source/henry/wiki/Analyze-Command)
